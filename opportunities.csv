@@ -1,0 +1,12 @@
+
+opportunity_id,title,company,opportunity_type,domain,required_skills,preferred_skills,eligibility,location,mode,description
+OP001,Python Developer Intern,DemoTech,Internship,Software Development,"Python;SQL;Git","Django;Flask",Computer Science students,Bengaluru,Hybrid,Work on Python application development
+OP002,Machine Learning Intern,AI Innovations,Internship,Artificial Intelligence,"Python;Machine Learning;NumPy","Pandas;Scikit-learn",Students with programming knowledge,Bengaluru,Onsite,Assist with machine learning projects
+OP003,Data Analyst Intern,DataWorks,Internship,Data Science,"Python;SQL;Pandas","Excel;Matplotlib;NumPy",Students interested in data analytics,Remote,Remote,Analyse datasets and prepare reports
+OP004,Web Development Intern,WebCraft,Internship,Web Development,"HTML;CSS;JavaScript","React;Django",Students with web development basics,Bengaluru,Hybrid,Build and maintain web applications
+OP005,Java Developer Intern,CodeSphere,Internship,Software Development,"Java;OOP;SQL","Spring Boot;Git",Computer Science students,Chennai,Onsite,Develop Java-based applications
+OP006,AI Research Intern,FutureAI,Internship,Artificial Intelligence,"Python;Deep Learning;Machine Learning","TensorFlow;PyTorch",Students interested in AI research,Remote,Remote,Explore AI and deep learning applications
+OP007,Frontend Developer Intern,PixelLabs,Internship,Web Development,"HTML;CSS;JavaScript","React;Git",Students with frontend development knowledge,Remote,Remote,Develop responsive user interfaces
+OP008,Database Intern,DataCore,Internship,Database Management,"SQL;DBMS","Python;MySQL",Students with database fundamentals,Bengaluru,Hybrid,Work with relational databases
+OP009,Cloud Computing Intern,CloudNova,Internship,Cloud Computing,"Python;Linux;Git","AWS;Docker",Students interested in cloud technology,Remote,Remote,Learn cloud deployment and infrastructure
+OP010,Software Engineering Intern,NextGen Systems,Internship,Software Engineering,"Python;Java;DSA;Git","SQL;JavaScript",Undergraduate engineering students,Bengaluru,Hybrid,Contribute to software engineering projects
